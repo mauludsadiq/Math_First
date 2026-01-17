@@ -22,28 +22,29 @@ Truth = **validated witness**.
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+python3 -m pip install --upgrade pip
+python3 -m pip install -e .
+python3 -m pip install -e ".[dev]"
 ```
 
 ### 1.2 Run deterministic demo (writes witness JSON)
 ```bash
-python -m experiments.run_demo --seed 0 --out results/demo_witness.json
+python3 -m experiments.run_demo --seed 0 --out results/demo_witness.json
 ```
 
 ### 1.3 Validate witness schema
 ```bash
-python -m tools.validate_witness --schema schemas/witness_v1.schema.json --in results/demo_witness.json
+python3 -m tools.validate_witness --schema schemas/witness_v1.schema.json --in results/demo_witness.json
 ```
 
 ### 1.4 Produce digest artifact
 ```bash
-python -m tools.digest_witness --in results/demo_witness.json --out results/demo_witness.digest.json
+python3 -m tools.digest_witness --in results/demo_witness.json --out results/demo_witness.digest.json
 ```
 
 ### 1.5 Run tests
 ```bash
-python -m pytest -q
+python3 -m pytest -q
 ```
 
 ---
@@ -61,16 +62,22 @@ A repo is **green** only if:
 ## 3) Directory Layout
 ```
 .
-├─ mf_core.py
+├─ pyproject.toml
+├─ src/
+│  └─ math_first/
+│     ├─ __init__.py
+│     └─ mf_core.py
 ├─ experiments/
+│  ├─ __init__.py
 │  └─ run_demo.py
 ├─ schemas/
 │  └─ witness_v1.schema.json
 ├─ tools/
+│  ├─ __init__.py
 │  ├─ digest_witness.py
 │  └─ validate_witness.py
 ├─ tests/
 │  └─ test_manifest_contract.py
 ├─ results/               # generated
-└─ requirements.txt
+└─ README.md
 ```
