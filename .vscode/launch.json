@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run demo (seed 0)",
+      "type": "python",
+      "request": "launch",
+      "module": "experiments.run_demo",
+      "args": ["--seed", "0", "--out", "results/demo_witness.json"],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}

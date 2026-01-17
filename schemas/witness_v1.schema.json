@@ -1,0 +1,38 @@
+{
+  "$id": "witness_v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "checks": {
+      "type": "object"
+    },
+    "digests": {
+      "type": "object"
+    },
+    "inputs": {
+      "type": "object"
+    },
+    "invariants": {
+      "type": "array"
+    },
+    "outputs": {
+      "type": "object"
+    },
+    "run": {
+      "type": "object"
+    },
+    "witness_version": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "witness_version",
+    "run",
+    "inputs",
+    "outputs",
+    "invariants",
+    "checks",
+    "digests"
+  ],
+  "title": "Mathematics-First Witness v1 (minimal)",
+  "type": "object"
+}

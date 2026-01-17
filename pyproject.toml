@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "math-first"
+version = "0.1.0"
+description = "Mathematics-First scaffold: witness + schema + digest enforcement"
+requires-python = ">=3.9"
+dependencies = [
+  "jsonschema>=4.22.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["math_first"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

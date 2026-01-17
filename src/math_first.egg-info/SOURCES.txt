@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/math_first/__init__.py
+src/math_first/mf_core.py
+src/math_first.egg-info/PKG-INFO
+src/math_first.egg-info/SOURCES.txt
+src/math_first.egg-info/dependency_links.txt
+src/math_first.egg-info/requires.txt
+src/math_first.egg-info/top_level.txt
+tests/test_manifest_contract.py
