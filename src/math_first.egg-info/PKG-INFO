@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: math-first
-Version: 0.1.0
-Summary: Mathematics-First scaffold: witness + schema + digest enforcement
-Requires-Python: >=3.9
-Requires-Dist: jsonschema>=4.22.0
-Provides-Extra: dev
-Requires-Dist: pytest>=7.0; extra == "dev"
